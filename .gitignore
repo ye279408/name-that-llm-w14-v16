@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Jupyter
+*.executed.ipynb
+
+# 数据与产物（竞赛数据不入库，从 Kaggle 获取）
+*.csv
+!docs/**/*.csv
+*.parquet
+*.npz
+*.npy
+submission*
+kaggle_pull/
+output/
+
+# 模型权重
+*.safetensors
+*.gguf
+*.bin
+
+# 归档与临时件
+*.tar.gz
+*.zip
+*.log
+gcm_login.log*
+
+# 编辑器/系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
